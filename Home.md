@@ -1,4 +1,4 @@
-`USE [EXACTUS6]
+USE [EXACTUS6]
 GO
 /****** Object:  StoredProcedure [INFOCORP].[SP_DSO_TRANS]    Script Date: 02/20/2016 14:09:30 ******/
 SET ANSI_NULLS ON
@@ -1375,4 +1375,4 @@ END
 
 --select * from #TMP_DSOCXCTOTAL
 --select * from #TMP_DSOCXCTOTAL1
---select * from #TMP_DSOCXCTOTAL2`
+--select * from #TMP_DSOCXCTOTAL2
